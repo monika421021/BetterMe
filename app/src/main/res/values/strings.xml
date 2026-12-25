@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BetterMe</string>
+    <string-array name="goal_units">
+        <item>Times</item>
+        <item>Glasses</item>
+        <item>Hours</item>
+        <item>Minutes</item>
+        <item>Pages</item>
+        <item>Kilometers</item>
+        <item>Repetitions</item>
+    </string-array>
+</resources>
